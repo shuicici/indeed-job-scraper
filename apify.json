@@ -1,0 +1,11 @@
+{
+  "name": "indeed-job-scraper",
+  "version": "1.0.0",
+  "title": "Indeed Job Scraper",
+  "description": "Extract job listings from Indeed",
+  "categories": ["Business Data", "HR", "Recruitment"],
+  "inputSchema": "INPUT.json",
+  "isPublic": true,
+  "isCloud": true,
+  "isAnonymous": false
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Indeed Scraper Input",
+  "type": "object",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "title": "Job Query",
+        "description": "Job title or keyword"
+      },
+      "location": {
+        "type": "string",
+        "title": "Location",
+        "description": "City, state, or zip"
+      },
+      "limit": {
+        "type": "integer",
+        "title": "Limit",
+        "default": 20
+      }
+    },
+    "required": ["query"]
+  }
+}
